@@ -19,17 +19,13 @@ docker build -t neof5portal .
 
 ### ASP.NET Core
 
-バージョン: 1.0.3 (project json)
+バージョン: 1.1 (csproj)
+
+※ ASP.NET Core 1.x は 2019年にサポートが終了しています。project.json から csproj へ移行済みのため、今後のバージョンアップ (.NET 10 等) は csproj ベースで行えます。
 
 ### 説明
 
-Dockerfileをビルドすると、ASP.NET Core 1.0 SDKが使用可能な環境が構築されます。
-
-> **注意**: 以前ベースにしていた `microsoft/dotnet:1.0.3-sdk-projectjson` は Docker Hub から削除されました。
-> また、MCR (`mcr.microsoft.com/dotnet/core/sdk`) には project.json 対応の SDK イメージが存在しません (1.1 以降は MSBuild/csproj のみ)。
-> そのため現在の Dockerfile は `ubuntu:14.04` に project.json 対応の最後の SDK (`1.0.0-preview2-003156`) と
-> 共有ランタイム 1.0.3 を直接ダウンロードしてインストールしています (ダウンロード元: `dotnetcli.blob.core.windows.net`)。
-> ダウンロード元が将来なくなった場合は、project.json を csproj に移行する必要があります。
+Dockerfileをビルドすると、ASP.NET Core 1.1 SDK (`mcr.microsoft.com/dotnet/core/sdk:1.1`) が使用可能な環境が構築されます。
 ソースツリーは、Docker内の `/root/app` に配置され、パッケージリストア、ビルドまで行われます。
 
 Webアプリを起動せず、ソースツリーをマウントして手動でdotnetを起動する場合は以下のようにします。
