@@ -5,12 +5,7 @@ VisualStudioVersion = 14.0.25420.1
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{42568060-AE32-4AA7-BB58-DF57573F6514}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{69AB2129-8C7D-4524-9B0F-E7FCEE3D4E09}"
-	ProjectSection(SolutionItems) = preProject
-		global.json = global.json
-	EndProjectSection
-EndProject
-Project("{8BB2217D-0F2D-49D1-97BC-3654ED321F3B}") = "Neof5WebSite", "src\Neof5WebSite\Neof5WebSite.xproj", "{11D2EE5B-3EA2-4165-8D04-6FC39D10AFA3}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Neof5WebSite", "src\Neof5WebSite\Neof5WebSite.csproj", "{11D2EE5B-3EA2-4165-8D04-6FC39D10AFA3}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
