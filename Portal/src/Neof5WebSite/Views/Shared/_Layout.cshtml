@@ -45,8 +45,8 @@
 		</div>
 	</div>
 
-    <environment names="Production">
-      @Html.Partial("_GoogleAnalytics")
+    <environment include="Production">
+      <partial name="_GoogleAnalytics" />
     </environment>
 
     @RenderSection("scripts", required: false)
